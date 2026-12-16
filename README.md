@@ -10,7 +10,7 @@
 ```
 
 <a href="https://github.com/iamumarmushtaq">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=39FF14&center=true&vCenter=true&width=620&lines=%3E+video+editor+%2B+AI+freak;%3E+yapcoder%3A+writes+code+between+renders;%3E+shipping+defensive+security+tools;%3E+25+repos.+0+dependencies.+233+tests." alt="video editor + AI freak, yapcoder, shipping defensive security tools" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=39FF14&center=true&vCenter=true&width=620&lines=%3E+video+editor+%2B+AI+freak;%3E+yapcoder%3A+writes+code+between+renders;%3E+shipping+defensive+security+tools;%3E+30+repos.+0+dependencies.+344+tests." alt="video editor + AI freak, yapcoder, shipping defensive security tools" />
 </a>
 
 <br/>
@@ -18,7 +18,7 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-0d1117?style=for-the-badge&logo=python&logoColor=39FF14)
 ![Defensive Security](https://img.shields.io/badge/defensive-security-0d1117?style=for-the-badge&logo=letsencrypt&logoColor=39FF14)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-0d1117?style=for-the-badge&logo=pypi&logoColor=39FF14)
-![Tests](https://img.shields.io/badge/tests-233_passing-0d1117?style=for-the-badge&logo=githubactions&logoColor=39FF14)
+![Tests](https://img.shields.io/badge/tests-344_passing-0d1117?style=for-the-badge&logo=githubactions&logoColor=39FF14)
 ![OpenSSF Scorecard](https://img.shields.io/badge/OpenSSF-Scorecard-0d1117?style=for-the-badge&logo=openssf&logoColor=39FF14)
 ![License](https://img.shields.io/badge/license-MIT-0d1117?style=for-the-badge&logo=opensourceinitiative&logoColor=39FF14)
 
@@ -32,10 +32,10 @@ umar@yapcoder:~$ cat ~/.stack
 python  ffmpeg  remotion  three.js  git  claude
 
 umar@yapcoder:~$ ls ~/security-suite | wc -l
-25
+30
 
 umar@yapcoder:~$ ./run-all-tests.sh
-[ OK ] 25/25 tools   233 tests passed   0 dependencies
+[ OK ] 30/30 tools   344 tests passed   0 dependencies
 
 umar@yapcoder:~$ cat ~/security-suite/RULES.md
 defensive only · offline first · your own files, logs and domains · no exploits
@@ -44,6 +44,16 @@ defensive only · offline first · your own files, logs and domains · no exploi
 ## `> ls ~/security-suite`
 
 Small CLI tools for blue teams and open-source maintainers. Standard-library Python, one file each, tests and CI on every repo.
+
+### `// new: AI-era & supply-chain`
+
+| tool | what it does |
+| :--- | :--- |
+| [`leaked-key-fixer`](https://github.com/iamumarmushtaq/leaked-key-fixer) | Found a leaked key? Get the exact revoke link and a clean-up plan, history included |
+| [`attack-checker`](https://github.com/iamumarmushtaq/attack-checker) | Were you hit by the 2025 npm attacks (chalk/debug, Shai-Hulud)? Checks lockfiles and leftovers |
+| [`slopsquat-guard`](https://github.com/iamumarmushtaq/slopsquat-guard) | Catch fake packages an AI made up before you install them |
+| [`hidden-prompt-scanner`](https://github.com/iamumarmushtaq/hidden-prompt-scanner) | Hidden text and invisible characters in AI agent instruction files |
+| [`cert-lifetime-readiness`](https://github.com/iamumarmushtaq/cert-lifetime-readiness) | Will your TLS certs survive the 200, 100 and 47 day limits coming from 2026? |
 
 ### `// heavy hitters`
 
